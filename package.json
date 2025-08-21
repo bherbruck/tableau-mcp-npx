@@ -1,0 +1,16 @@
+{
+  "name": "tableau-mcp-npx",
+  "type": "module",
+  "bin": {
+    "tableau-mcp": "./tableau-mcp/build/index.js"
+  },
+  "scripts": {
+    "postinstall": "node ./scripts/postinstall.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0"
+  },
+  "dependencies": {
+    "node-stream-zip": "^1.15.0"
+  }
+}
